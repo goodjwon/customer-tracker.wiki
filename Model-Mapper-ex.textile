@@ -5,7 +5,7 @@ help Url :
 * http://www.baeldung.com/entity-to-and-from-dto-for-a-java-spring-application
 
 
-@Controller
+@Controller<pre><code></code></pre>
 class PostRestController {
  
     @Autowired
